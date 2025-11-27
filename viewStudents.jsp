@@ -19,7 +19,7 @@ Connection con = DBConnection.getCon();
 Statement st = con.createStatement();
 ResultSet rs = st.executeQuery("SELECT * FROM students");
 
-while(rs.next()){
+while(rs.next()){  
 %>
 
 <tr>

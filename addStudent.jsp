@@ -3,8 +3,8 @@
 <%
 String msg = "";
 
-if(request.getParameter("submit") != null){
-    String name = request.getParameter("name");
+if(.getParameter("submit") != null){  
+    String name = rerequestquest.getParameter("name");
     String email = request.getParameter("email");
     String password = request.getParameter("password");
 
